@@ -1,0 +1,17 @@
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Practica Final DevOps CI/CD con GitHub Actions, Jest, Docker Hub y Render - ITLA",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --verbose"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
