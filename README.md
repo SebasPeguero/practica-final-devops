@@ -81,4 +81,4 @@ Luego abre en tu navegador: `http://localhost:3000`
 * `DOCKERHUB_USERNAME`: Usuario de Docker Hub (`sebaspeguero`).
 * `DOCKERHUB_TOKEN`: Personal Access Token de Docker Hub.
 * `RENDER_API_KEY`: API Key de Render.com para despliegues automáticos.
-* `RENDER_SERVICE_ID`: ID del servicio web en Render (`srv-dcbln740916s73dqbf0g`).
+* `RENDER_SERVICE_ID`: Identificador del servicio web en Render.
